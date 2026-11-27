@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search - Prompt to Payroll | Practical AI Tools for Work</title>
+<meta name="description" content="Search Prompt to Payroll: guides, comparisons, and prompt kits on practical AI tools for work.">
+<link rel="canonical" href="https://prompttopayroll-dev.github.io/search.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand">
+      <a class="logo" href="index.html">Prompt <span class="arrow">&#8594;</span> Payroll</a>
+      <span class="tagline">Practical AI Tools for Work</span>
+    </div>
+    <nav class="nav-links">
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="search.html">Search</a>
+      <a href="https://www.youtube.com/@prompttopayroll">YouTube</a>
+      <a class="btn" href="https://www.youtube.com/@prompttopayroll?sub_confirmation=1">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="container">
+      <h1 class="section-title">Search</h1>
+      <p class="section-sub">Find guides, comparisons, and prompt kits across the site.</p>
+      <div class="search-box">
+        <input type="search" id="q" placeholder="Try: meeting notes, presentations, free AI tools..." autocomplete="off" autofocus>
+      </div>
+      <p id="search-status" class="search-status"></p>
+      <div class="post-list" id="results"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="col">
+        <h4>Prompt to Payroll</h4>
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="mailto:prompttopayroll@gmail.com">prompttopayroll@gmail.com</a>
+      </div>
+      <div class="col">
+        <h4>Watch</h4>
+        <a href="https://www.youtube.com/@prompttopayroll">YouTube</a>
+        <a href="https://www.tiktok.com/@prompttopayroll">TikTok</a>
+        <a href="https://www.instagram.com/prompttopayroll">Instagram</a>
+      </div>
+    </div>
+    <p class="footer-note">Some links on this site may be affiliate links, which means we may earn a commission at no extra cost to you. We only feature tools we have tested ourselves.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var input = document.getElementById('q');
+  var results = document.getElementById('results');
+  var status = document.getElementById('search-status');
+  var index = [];
+
+  function render(items, query) {
+    results.innerHTML = '';
+    if (!query) { status.textContent = ''; return; }
+    if (!items.length) {
+      status.textContent = 'No results for "' + query + '". Try a tool name or a work task.';
+      return;
+    }
+    status.textContent = items.length + (items.length === 1 ? ' result' : ' results') + ' for "' + query + '"';
+    items.forEach(function (item) {
+      var a = document.createElement('a');
+      a.className = 'post-card';
+      a.href = item.url;
+      a.innerHTML = '<span class="tag"></span><h3></h3><p></p>';
+      a.querySelector('.tag').textContent = item.category;
+      a.querySelector('h3').textContent = item.title;
+      a.querySelector('p').textContent = item.excerpt;
+      results.appendChild(a);
+    });
+  }
+
+  function search() {
+    var query = input.value.trim().toLowerCase();
+    if (query.length < 2) { render([], ''); return; }
+    var terms = query.split(/\s+/);
+    var scored = index.map(function (item) {
+      var hay = (item.title + ' ' + item.excerpt + ' ' + item.keywords + ' ' + item.category).toLowerCase();
+      var score = 0;
+      terms.forEach(function (t) {
+        if (item.title.toLowerCase().indexOf(t) !== -1) score += 3;
+        if (hay.indexOf(t) !== -1) score += 1;
+      });
+      return { item: item, score: score };
+    }).filter(function (s) { return s.score > 0; });
+    scored.sort(function (a, b) { return b.score - a.score; });
+    render(scored.map(function (s) { return s.item; }), input.value.trim());
+  }
+
+  fetch('search.json').then(function (r) { return r.json(); }).then(function (data) {
+    index = data;
+    input.addEventListener('input', search);
+    var params = new URLSearchParams(location.search);
+    if (params.get('q')) { input.value = params.get('q'); search(); }
+  }).catch(function () {
+    status.textContent = 'Search index failed to load. Please try again.';
+  });
+})();
+</script>
+
+</body>
+</html>
