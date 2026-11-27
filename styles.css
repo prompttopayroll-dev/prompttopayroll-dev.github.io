@@ -128,3 +128,7 @@ footer.site-footer { border-top: 1px solid var(--border); padding: 44px 0 56px; 
 .footer-grid .col h4 { font-size: .85rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin-bottom: 12px; }
 .footer-grid .col a { display: block; color: var(--text); font-size: .95rem; margin-bottom: 8px; }
 .footer-note { color: var(--muted); font-size: .82rem; margin-top: 32px; max-width: 640px; }
+
+/* Brand lockup */
+.brand { display: flex; flex-direction: column; line-height: 1.15; }
+.tagline { font-size: .66rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
