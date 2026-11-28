@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://prompttopayroll-dev.github.io/sitemap.xml
+Sitemap: https://prompttopayroll.netlify.app/sitemap.xml
