@@ -54,5 +54,12 @@
     "category": "Tool Guides",
     "excerpt": "Honest review of Instinct, the invite-only AI personal assistant you message on WhatsApp or iMessage. What it does well, where it falls short, who it suits.",
     "keywords": "instinct ai assistant review whatsapp imessage personal assistant invite beta delegate tasks ai coworker"
+  },
+  {
+    "title": "Contact - Prompt to Payroll",
+    "url": "contact.html",
+    "category": "Contact",
+    "excerpt": "Contact form for suggestions, corrections, or tools you want tested.",
+    "keywords": "contact email message suggestions corrections"
   }
 ]
