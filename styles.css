@@ -28,7 +28,8 @@ header.site-header {
   border-bottom: 1px solid var(--border);
 }
 .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
-.logo { font-size: 1.25rem; font-weight: 800; color: var(--text); letter-spacing: -.02em; }
+.logo { font-size: 1.25rem; font-weight: 800; color: var(--text); letter-spacing: -.02em; display: flex; align-items: center; gap: .55rem; }
+.logo-mark { width: 34px; height: 34px; border-radius: 8px; }
 .logo:hover { text-decoration: none; }
 .logo .arrow { color: var(--accent); }
 .nav-links { display: flex; gap: 22px; align-items: center; }
