@@ -1,65 +1,72 @@
 [
-  {
-    "title": "Prompt to Payroll - Practical AI Tools for Work",
-    "url": "index.html",
-    "category": "Home",
-    "excerpt": "Real AI tool tests. We try it, you see the result. Guides, comparisons, and free prompt kits for work.",
-    "keywords": "ai tools work home channel tests"
-  },
-  {
-    "title": "AI Tools for Meetings: What Actually Works (Tested)",
-    "url": "ai-tools-for-meetings.html",
-    "category": "Tool Guides",
-    "excerpt": "AI meeting tools tested on real calls: Fireflies, Otter, Fathom, tl;dv, and the built-in AI in Zoom, Meet, and Teams.",
-    "keywords": "ai tools meetings transcription summary notes fireflies otter fathom tldv zoom meet teams action items"
-  },
-  {
-    "title": "ChatGPT vs Gemini for Work: An Honest Comparison",
-    "url": "chatgpt-vs-gemini-for-work.html",
-    "category": "Comparisons",
-    "excerpt": "ChatGPT vs Gemini on real work tasks: writing, research, spreadsheets, email. Which free plan wins each task.",
-    "keywords": "chatgpt vs gemini comparison work writing research spreadsheets email free plan openai google"
-  },
-  {
-    "title": "The Best Free AI Tools for Work (Tested on Real Tasks)",
-    "url": "best-free-ai-tools-for-work.html",
-    "category": "Tool Guides",
-    "excerpt": "Seven free AI tools we use for writing, meetings, research, and presentations: ChatGPT, Claude, NotebookLM, Gamma, Fireflies, Grammarly, Perplexity.",
-    "keywords": "best free ai tools work chatgpt claude notebooklm gamma fireflies grammarly perplexity writing meetings research presentations"
-  },
-  {
-    "title": "About Prompt to Payroll",
-    "url": "about.html",
-    "category": "About",
-    "excerpt": "Who we are, how we test AI tools, and how this site makes money.",
-    "keywords": "about methodology testing disclosure trust"
-  },
-  {
-    "title": "Claude Meetings, Sheets, and Whiteboards: What Anthropic's New Work Tools Actually Do",
-    "url": "claude-meetings-sheets-whiteboards.html",
-    "category": "Tool Guides",
-    "excerpt": "Claude joins video calls, builds spreadsheets, and brainstorms on whiteboards. What each new feature does, which plans get it, and free alternatives.",
-    "keywords": "claude meetings sheets whiteboards anthropic ai meeting notes tasks spreadsheet brainstorm free plan team enterprise"
-  },
-  {
-    "title": "Google Workspace Studio Skills: Teach Gemini a Task Once, Use It Everywhere",
-    "url": "google-workspace-studio-skills.html",
-    "category": "Tool Guides",
-    "excerpt": "Reusable Gemini instructions across Gmail, Docs, Chat, and Slides. How to build a skill step by step and who gets access.",
-    "keywords": "google workspace studio skills gemini automate gmail docs slides flows instructions brand voice"
-  },
-  {
-    "title": "Instinct Review: An AI Assistant You Hand Work To, Not a Chatbot You Prompt",
-    "url": "instinct-review.html",
-    "category": "Tool Guides",
-    "excerpt": "Honest review of Instinct, the invite-only AI personal assistant you message on WhatsApp or iMessage. What it does well, where it falls short, who it suits.",
-    "keywords": "instinct ai assistant review whatsapp imessage personal assistant invite beta delegate tasks ai coworker"
-  },
-  {
-    "title": "Contact - Prompt to Payroll",
-    "url": "contact.html",
-    "category": "Contact",
-    "excerpt": "Contact form for suggestions, corrections, or tools you want tested.",
-    "keywords": "contact email message suggestions corrections"
-  }
+ {
+  "title": "Best Free AI Email Writers, Tested on Real Work Email",
+  "url": "best-free-ai-email-writers.html",
+  "category": "Tool Guides",
+  "excerpt": "ChatGPT, Gemini, and Claude tested on the emails you actually dread writing: overdue invoice, vague request, cold pitch, third follow-up.",
+  "keywords": "ai email writer free chatgpt gemini claude write emails"
+ },
+ {
+  "title": "Prompt to Payroll - Practical AI Tools for Work",
+  "url": "index.html",
+  "category": "Home",
+  "excerpt": "Real AI tool tests. We try it, you see the result. Guides, comparisons, and free prompt kits for work.",
+  "keywords": "ai tools work home channel tests"
+ },
+ {
+  "title": "AI Tools for Meetings: What Actually Works (Tested)",
+  "url": "ai-tools-for-meetings.html",
+  "category": "Tool Guides",
+  "excerpt": "AI meeting tools tested on real calls: Fireflies, Otter, Fathom, tl;dv, and the built-in AI in Zoom, Meet, and Teams.",
+  "keywords": "ai tools meetings transcription summary notes fireflies otter fathom tldv zoom meet teams action items"
+ },
+ {
+  "title": "ChatGPT vs Gemini for Work: An Honest Comparison",
+  "url": "chatgpt-vs-gemini-for-work.html",
+  "category": "Comparisons",
+  "excerpt": "ChatGPT vs Gemini on real work tasks: writing, research, spreadsheets, email. Which free plan wins each task.",
+  "keywords": "chatgpt vs gemini comparison work writing research spreadsheets email free plan openai google"
+ },
+ {
+  "title": "The Best Free AI Tools for Work (Tested on Real Tasks)",
+  "url": "best-free-ai-tools-for-work.html",
+  "category": "Tool Guides",
+  "excerpt": "Seven free AI tools we use for writing, meetings, research, and presentations: ChatGPT, Claude, NotebookLM, Gamma, Fireflies, Grammarly, Perplexity.",
+  "keywords": "best free ai tools work chatgpt claude notebooklm gamma fireflies grammarly perplexity writing meetings research presentations"
+ },
+ {
+  "title": "About Prompt to Payroll",
+  "url": "about.html",
+  "category": "About",
+  "excerpt": "Who we are, how we test AI tools, and how this site makes money.",
+  "keywords": "about methodology testing disclosure trust"
+ },
+ {
+  "title": "Claude Meetings, Sheets, and Whiteboards: What Anthropic's New Work Tools Actually Do",
+  "url": "claude-meetings-sheets-whiteboards.html",
+  "category": "Tool Guides",
+  "excerpt": "Claude joins video calls, builds spreadsheets, and brainstorms on whiteboards. What each new feature does, which plans get it, and free alternatives.",
+  "keywords": "claude meetings sheets whiteboards anthropic ai meeting notes tasks spreadsheet brainstorm free plan team enterprise"
+ },
+ {
+  "title": "Google Workspace Studio Skills: Teach Gemini a Task Once, Use It Everywhere",
+  "url": "google-workspace-studio-skills.html",
+  "category": "Tool Guides",
+  "excerpt": "Reusable Gemini instructions across Gmail, Docs, Chat, and Slides. How to build a skill step by step and who gets access.",
+  "keywords": "google workspace studio skills gemini automate gmail docs slides flows instructions brand voice"
+ },
+ {
+  "title": "Instinct Review: An AI Assistant You Hand Work To, Not a Chatbot You Prompt",
+  "url": "instinct-review.html",
+  "category": "Tool Guides",
+  "excerpt": "Honest review of Instinct, the invite-only AI personal assistant you message on WhatsApp or iMessage. What it does well, where it falls short, who it suits.",
+  "keywords": "instinct ai assistant review whatsapp imessage personal assistant invite beta delegate tasks ai coworker"
+ },
+ {
+  "title": "Contact - Prompt to Payroll",
+  "url": "contact.html",
+  "category": "Contact",
+  "excerpt": "Contact form for suggestions, corrections, or tools you want tested.",
+  "keywords": "contact email message suggestions corrections"
+ }
 ]
