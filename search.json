@@ -47,5 +47,12 @@
     "category": "Tool Guides",
     "excerpt": "Reusable Gemini instructions across Gmail, Docs, Chat, and Slides. How to build a skill step by step and who gets access.",
     "keywords": "google workspace studio skills gemini automate gmail docs slides flows instructions brand voice"
+  },
+  {
+    "title": "Instinct Review: An AI Assistant You Hand Work To, Not a Chatbot You Prompt",
+    "url": "instinct-review.html",
+    "category": "Tool Guides",
+    "excerpt": "Honest review of Instinct, the invite-only AI personal assistant you message on WhatsApp or iMessage. What it does well, where it falls short, who it suits.",
+    "keywords": "instinct ai assistant review whatsapp imessage personal assistant invite beta delegate tasks ai coworker"
   }
 ]
