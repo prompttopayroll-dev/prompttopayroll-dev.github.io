@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4BXXKZJZTZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4BXXKZJZTZ');
+</script>
+
+<title>Google Workspace Studio Skills: Automate Gmail and Docs with Gemini - Prompt to Payroll</title>
+<meta name="description" content="Google Workspace Studio skills let you teach Gemini a task once and reuse it across Gmail, Docs, Chat, and Slides. What skills are, how to build one step by step, and who actually gets access.">
+<link rel="canonical" href="https://prompttopayroll.netlify.app/google-workspace-studio-skills.html">
+<link rel="icon" type="image/png" href="logo.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Google Workspace Studio Skills: Automate Gmail and Docs with Gemini">
+<meta property="og:description" content="Teach Gemini a task once, reuse it across Gmail, Docs, Chat, and Slides. How Workspace Studio skills work and who gets them.">
+<meta property="og:url" content="https://prompttopayroll.netlify.app/google-workspace-studio-skills.html">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand">
+      <a class="logo" href="index.html"><img src="logo.png" alt="Prompt to Payroll logo" class="logo-mark">Prompt <span class="arrow">&#8594;</span> Payroll</a>
+      <span class="tagline">Practical AI Tools for Work</span>
+    </div>
+    <nav class="nav-links">
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="search.html">Search</a>
+      <a href="https://www.youtube.com/@prompttopayroll">YouTube</a>
+      <a class="btn" href="https://www.youtube.com/@prompttopayroll?sub_confirmation=1">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="post container">
+    <h1>Google Workspace Studio Skills: Teach Gemini a Task Once, Use It Everywhere</h1>
+    <p class="meta">A Prompt to Payroll guide &middot; Based on Google's official documentation</p>
+
+    <p>If you keep typing the same instructions at Gemini, "write this in our brand voice," "fill in this proposal template," "draft a reply using our refund policy," Google has built the fix. It is called skills, and it lives inside Google Workspace Studio. A skill is a saved, reusable set of instructions you give Gemini once and then call up by name across Gmail, Docs, Chat, and Slides.</p>
+    <p>This guide covers what skills are, what they are good for, how to build one step by step, and the part that decides whether any of this applies to you: who actually gets access.</p>
+
+    <h2>What a skill is</h2>
+    <p>A skill is a customizable, reusable instruction set for Gemini. Instead of re-explaining a task every time, you write the instructions once, save them as a named skill, and then @mention that skill in the Gemini side panel in Gmail, Chat, Docs, or Slides, or open it inside Workspace Studio. Gemini follows those instructions every time, with your wording, your format, and your sources.</p>
+    <p>You can also control what Gemini is allowed to look at when it runs the skill: your Drive, Gmail, Chat, Calendar, and the web are selectable sources, and you can attach specific reference files or folders as context.</p>
+
+    <h2>What skills are good for</h2>
+    <p>Google's own examples map well to everyday office work:</p>
+    <ul>
+      <li><strong>Form filling.</strong> A "Fill out this template" skill that makes a copy of your proposal, event, or partnership document and fills it out for you.</li>
+      <li><strong>Brand consistency.</strong> A "Brand Guidelines" skill that creates or revises docs, slides, and emails in your brand voice, so the whole team sounds the same without a style lecture.</li>
+      <li><strong>Email drafting.</strong> A skill that scans incoming customer emails and drafts replies using your standard policies, built straight from the Gmail side panel.</li>
+      <li><strong>Cross-app reuse.</strong> One skill works in Gmail, Chat, Docs, and Slides, so you do not rebuild the same instruction for each app.</li>
+    </ul>
+    <p>If this sounds familiar, it should: a skill is essentially a saved, shareable prompt with file access. It is the same idea as the prompt kits we publish, productized inside Workspace.</p>
+
+    <h2>How to create a skill, step by step</h2>
+    <ol>
+      <li>Open Google Workspace Studio and select <strong>Skills</strong> on the left, then <strong>Create</strong>.</li>
+      <li>Describe what you want the skill to do in the builder chat window, in plain language.</li>
+      <li>Review the instructions Gemini generates and adjust them until they read the way you would explain the task to a new hire.</li>
+      <li>Choose your sources: Drive and web are checked by default; add Gmail, Chat, or Calendar if the task needs them. Attach reference files or folders from Drive if the skill should follow a specific template or document.</li>
+      <li>Test it: describe a scenario in the builder and review how the skill responds.</li>
+      <li>Select <strong>Turn on</strong>.</li>
+    </ol>
+    <p>You can also start from one of Google's pre-created templates for common tasks. Some templates turn on immediately; others let you customize first, then add them to your skills.</p>
+    <p>To use a skill after that, @mention it in the Gemini side panel in Gmail, Docs, Chat, or Slides. To edit, test, or reorganize it later, open it in Workspace Studio.</p>
+
+    <h2>Skills inside automations</h2>
+    <p>Skills also plug into Workspace Studio flows, Google's no-code automations for Workspace. When you build a flow, add an <strong>Ask Gemini</strong> step and attach one or more skills to it. A practical example: an automated flow that handles incoming client email can use your "Client Communication" skill so every automated reply stays on-brand.</p>
+    <p>One honest limit: a skill directs how Gemini acts within its existing capabilities. It does not give Gemini new powers, so a skill cannot make it do something the tool cannot already do.</p>
+
+    <h2>Who gets access (the fine print)</h2>
+    <p>This is where most announcements get vague, so here is the actual list. Skills in Workspace Studio are available to:</p>
+    <ul>
+      <li>Google Workspace <strong>Business Starter, Business Standard, and Business Plus</strong></li>
+      <li><strong>Enterprise Standard and Enterprise Plus</strong></li>
+      <li>Education editions (Fundamentals, Standard, Plus) and eligible Google AI education add-ons</li>
+      <li><strong>Personal Google accounts</strong>, but only through the Google Workspace Experiments program for now</li>
+    </ul>
+    <p>Three more caveats worth knowing: the rollout is gradual, so your account may not show skills yet; for work and school accounts an admin controls whether skills are on, and whether they can be shared outside your organization; and school accounts designated as under 18 cannot use the AI features in Workspace Studio.</p>
+
+    <h2>Free vs paid, honestly</h2>
+    <p>There is no fully free path here for most people. Skills live inside paid Workspace editions, and the personal-account route runs through the Experiments program rather than the standard free Gmail account. If your workplace already pays for any Workspace Business edition, even the entry-level one, this is included, so check before assuming you need something new.</p>
+    <p>If you are on a free personal Gmail account, you are not locked out of the underlying technique. The free Gemini app (and free ChatGPT or Claude) will follow the same saved instructions if you keep them somewhere and paste them in; that manual version is exactly what our <a href="https://payrollpro8.gumroad.com/l/grskrp">free prompt pack</a> is built for. Our <a href="chatgpt-vs-gemini-for-work.html">ChatGPT vs Gemini comparison</a> shows how far each free plan goes on real work tasks.</p>
+
+    <h2>The bottom line</h2>
+    <p>Skills are the most useful Gemini feature for people who repeat themselves: write the instruction once, reuse it in every Workspace app, and hand it to your team so everyone gets the same output. If you have a paid Workspace plan, build one skill this week, start with the task you explain most often. If you are on a free account, the same idea works with a saved prompt and thirty seconds of copy-paste.</p>
+
+    <h2>Start with tested prompts</h2>
+    <p>The <a href="https://payrollpro8.gumroad.com/l/ntwbpb">Meeting Notes Kit</a> is 18 tested prompts and 7 templates that turn any meeting transcript into clean notes, decisions, and action items in about 10 minutes, using free ChatGPT, Claude, or Gemini. Want a taste first? The <a href="https://payrollpro8.gumroad.com/l/grskrp">free mini pack</a> has 5 of the prompts, no email required to look.</p>
+    <p><a class="btn" href="https://payrollpro8.gumroad.com/l/ntwbpb">Buy the Meeting Notes Kit, $9</a></p>
+
+    <h2>More from the tests</h2>
+    <p>See how Gemini's free plan stacks up in our <a href="chatgpt-vs-gemini-for-work.html">ChatGPT vs Gemini for work</a> comparison, and check the <a href="best-free-ai-tools-for-work.html">best free AI tools for work</a> for the full tested list. New guides land on the <a href="https://www.youtube.com/@prompttopayroll">Prompt to Payroll channel</a> first.</p>
+  </article>
+  <section class="newsletter">
+    <div class="container newsletter-box">
+      <h2>Get new guides by email</h2>
+      <p>Every new tool test and guide, sent when it goes live. Free, no spam, unsubscribe anytime.</p>
+      <form class="newsletter-form" action="https://buttondown.com/api/emails/embed-subscribe/prompttopayroll" method="post" target="_blank">
+        <label class="sr-only" for="nl-email">Email address</label>
+        <input id="nl-email" type="email" name="email" placeholder="you@example.com" required>
+        <input type="hidden" name="embed" value="1">
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+      <p class="newsletter-note">You can also subscribe on <a href="https://buttondown.com/prompttopayroll">our newsletter page</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="col">
+        <h4>Prompt to Payroll</h4>
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="mailto:prompttopayroll@gmail.com">prompttopayroll@gmail.com</a>
+      </div>
+      <div class="col">
+        <h4>Follow</h4>
+        <a href="https://www.youtube.com/@prompttopayroll">YouTube</a>
+        <a href="https://www.tiktok.com/@prompttopayroll">TikTok</a>
+        <a href="https://www.instagram.com/prompttopayroll">Instagram</a>
+        <a href="https://www.linkedin.com/in/prompt-to-payroll-5087a2452">LinkedIn</a>
+      </div>
+      <div class="col">
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="refund.html">Refund Policy</a>
+      </div>
+    </div>
+    <p class="footer-note">Some links on this site may be affiliate links, which means we may earn a commission at no extra cost to you. We only feature tools we have tested ourselves.</p>
+    <p class="footer-note">&copy; Prompt to Payroll. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

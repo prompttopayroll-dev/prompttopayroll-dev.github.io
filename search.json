@@ -33,5 +33,19 @@
     "category": "About",
     "excerpt": "Who we are, how we test AI tools, and how this site makes money.",
     "keywords": "about methodology testing disclosure trust"
+  },
+  {
+    "title": "Claude Meetings, Sheets, and Whiteboards: What Anthropic's New Work Tools Actually Do",
+    "url": "claude-meetings-sheets-whiteboards.html",
+    "category": "Tool Guides",
+    "excerpt": "Claude joins video calls, builds spreadsheets, and brainstorms on whiteboards. What each new feature does, which plans get it, and free alternatives.",
+    "keywords": "claude meetings sheets whiteboards anthropic ai meeting notes tasks spreadsheet brainstorm free plan team enterprise"
+  },
+  {
+    "title": "Google Workspace Studio Skills: Teach Gemini a Task Once, Use It Everywhere",
+    "url": "google-workspace-studio-skills.html",
+    "category": "Tool Guides",
+    "excerpt": "Reusable Gemini instructions across Gmail, Docs, Chat, and Slides. How to build a skill step by step and who gets access.",
+    "keywords": "google workspace studio skills gemini automate gmail docs slides flows instructions brand voice"
   }
 ]
